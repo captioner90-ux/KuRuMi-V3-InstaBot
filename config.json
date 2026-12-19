@@ -1,11 +1,11 @@
 {
-  "botName": "KuRuMi",
-  "prefix": "-",
+  "botName": "ִֶָ𝚂𝙴𝚂𝚂𝚈𓂃𝚈𝚄𝙰˖ ִֶָ🍓🍒་༘-🎐🫧",
+  "prefix": "!",
   "adminNames": [
-    "NISAN EDITZ"
+    "𝗔𝗬𝗔𝗡 𝗘𝗫𝗜𝗦𝗧'𝗦🧃"
   ],
   "adminUIDs": [
-    "21490967725"
+    "18931092073"
   ],
   "dmWork": true,
   "adminOnly": false,
@@ -42,9 +42,9 @@
     "enabled": true,
     "host": "0.0.0.0",
     "port": 3000,
-    "username": "nisan",
-    "password": "change-this-password",
-    "displayName": "NISAN EDITZ"
+    "username": "Ayanxso",
+    "password": "Ayan88",
+    "displayName": "-𝚈𝚄𝙰-🍒"
   },
   "approvalMode": false,
   "approvedThreads": []
