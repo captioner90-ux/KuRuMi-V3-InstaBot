@@ -48,8 +48,8 @@ module.exports = {
         await threadData.removeMember(threadID, userID);
       }
       
-      const leaveMsg = `Goodbye @${username}!\n` +
-                      `Tor moto abal chuda user dorkar nai`;
+      const leaveMsg = `𝚅𝚊𝚐𝚐 𝚔𝚞𝚝𝚝𝚊𝚛 𝚋𝚊𝚌𝚌𝚊 @${username}!\n` +
+                      `𝙻𝚎𝚏𝚝 𝚗𝚒𝚜𝚘𝚜 𝚗𝚊 𝚙𝚘𝚛𝚎 𝚊𝚏𝚜𝚘𝚜 𝚔𝚘𝚛𝚋𝚒 𝚍𝚎𝚔𝚑𝚒𝚜 😡😾`;
       
       await message.reply(leaveMsg);
     } catch (e) {
